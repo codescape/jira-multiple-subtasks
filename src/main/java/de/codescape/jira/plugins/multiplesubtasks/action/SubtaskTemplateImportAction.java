@@ -120,7 +120,7 @@ public class SubtaskTemplateImportAction extends JiraWebActionSupport {
         output.append("Importing project templates").append(NEWLINE);
         log.info("Importing project templates");
         getProjectsWithQuickSubtasksTemplates().forEach(project -> {
-            PluginSettings settingsForProject = pluginSettingsFactory.createSettingsForKey(project.getKey());
+            PluginSettings settingsForProject = pluginSettingsFactory.createSettingsForNamespace(project.getKey());
             String templatesForProject = (String) settingsForProject.get(QUICK_SUBTASKS_PROJECT_TEMPLATES);
             if (templatesForProject != null) {
                 long counter = importQuickSubtasksTemplatesForProject(project, templatesForProject);
@@ -153,7 +153,7 @@ public class SubtaskTemplateImportAction extends JiraWebActionSupport {
     private List<Project> getProjectsWithQuickSubtasksTemplates() {
         List<Project> projectsWithTemplates = new ArrayList<>();
         projectManager.getProjectObjects().forEach(project -> {
-            PluginSettings settingsForProject = pluginSettingsFactory.createSettingsForKey(project.getKey());
+            PluginSettings settingsForProject = pluginSettingsFactory.createSettingsForNamespace(project.getKey());
             String templatesForProject = (String) settingsForProject.get(QUICK_SUBTASKS_PROJECT_TEMPLATES);
             if (templatesForProject != null) {
                 projectsWithTemplates.add(project);

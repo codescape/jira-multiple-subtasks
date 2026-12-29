@@ -12,6 +12,7 @@ category: Administration
 ### [Unreleased]
 
 * refactor: introduce null-safety for summary
+* feat: prepare for Jira 12
 
 ### [26.11.0] - 2026-11-20
 
