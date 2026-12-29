@@ -15,6 +15,7 @@ category: Administration
 * feat: prepare for Jira 12
 * fix: GitHub action without apt-get
 * feat: prepare Docker setup for Jira 12
+* docs: update compatibility matrix
 
 ### [26.11.0] - 2026-11-20
 
