@@ -14,6 +14,7 @@ category: Administration
 * refactor: introduce null-safety for summary
 * feat: prepare for Jira 12
 * fix: GitHub action without apt-get
+* feat: prepare Docker setup for Jira 12
 
 ### [26.11.0] - 2026-11-20
 
